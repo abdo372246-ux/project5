@@ -1,0 +1,83 @@
+body{
+    font-family: sans-serif;
+    margin:0;
+    background-color: rgb(255, 255, 255);
+}
+header{
+    justify-items: center;
+    padding-top: 1px;
+    color: white;
+    height:150px;
+    border-radius: 0px 0px 15px 15px;
+    position: sticky;
+    top:0;
+    width: 100%;
+    float: left;
+    background-image: linear-gradient(to top,transparent 0% ,aquamarine 50%);
+
+}
+#Background{
+    background-image:linear-gradient(to bottom,transparent 70%,white 99%), url(./christ-church-oxford.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 700px;
+
+}
+form{
+    justify-self: center;
+    display: flex;
+    justify-content: center;
+    align-items: left;
+    width:350px;
+    height: 330px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 15px;
+    flex-direction: column;
+}
+input[type="number"]{
+    border-radius: 10px;
+    border:rgb(175, 175, 175) solid 1px;
+    padding-left: 20px;
+    width: 100px;
+    height: 30px;
+}
+input{
+    margin: 10px;
+}
+table
+{
+    margin: 10px;
+
+}
+td{
+    border: solid 1px rgb(0, 19, 163);
+    width: 50%;
+    padding: 6px;
+    font-weight:bold;
+
+}
+button{
+    margin-top: 20px;
+    width: 100px;
+    height:40px;
+    background-color: rgb(255, 255, 255);
+    border: solid 1px rgb(186, 186, 186);
+    border-radius: 10px;
+    cursor:pointer;
+}
+.center,button{
+    align-self: center;
+}
+.left{
+    margin-left: 40px;
+}
+button:hover{
+    background-color: rgb(242, 242, 242);
+}
+table{
+    width: 90%;
+    border: solid 1px rgb(11, 182, 238);
+
+}

@@ -1,0 +1,47 @@
+<!doctype html>
+<html>
+    <head>
+        <link rel="stylesheet" href="changeyourdegrea.css">
+        <script ></script>
+        <title>ChangeToPercent</title>
+        <meta auther="AdoAdhm">
+    </head>
+    <body>
+        <header>
+            <h1>Cange Your Degrea To Percent</h1>
+        </header>
+        <section id="Background">
+            <form>
+                <div class="center">
+                    <label for="YourDegree">Your Degree</label>
+                    <input id="YourDegree" type="number" value="0">
+              
+                </div>
+               <div class="center">
+                    <label for="FinalDegree">Final Degree</label>
+                    <input type="number" value="0" id="FinalDegree">
+                </div>
+                <div class="left">
+                    <input type="checkbox" id="Schools">
+                    <label for="Schools">Show Universities</label>
+                </div>
+                <div class="left" >
+                    <input name="Universities" type="radio" id="ICan">
+                    <label for="ICan">Universities I Can Join</label>
+              </div>
+               <div class="left">
+                    <input name="Universities" type="radio" id="ICanNot">
+                    <label for="ICanNot">Universities I Can Not Join</label>
+               </div>
+               <p id="massage" class="center"></p>
+            <button onclick="convert()" type="button">Convert</button>
+               
+            </form>
+        </section>
+        <section id="Universities">
+            <table>
+            </table>
+        </section>
+        <script src="changeyourdegrea.js"></script>
+    </body>
+</html>
